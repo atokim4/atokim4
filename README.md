@@ -1,4 +1,4 @@
-Hi, I'm Sunnatulla, a web developer in Tashkent, Uzbekistan (UTC+5). I fix and build apps in React, Next.js, Vue, Node.js and PHP. At Iplus I worked on TVCOM, a React app for Samsung and LG smart TVs.
+A web developer from Uzbekistan. I fix and build apps in React, Next.js, Vue, Node.js and PHP. At Iplus I worked on TVCOM, a React app for Samsung and LG smart TVs.
 
 If a proposal of mine brought you here, these are the ones to open first. They are personal projects, not client work.
 
